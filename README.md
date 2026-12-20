@@ -2,7 +2,6 @@
 
 **Estudiante:** Lisbeth Yulisa Verdezoto Mejia
 **Asignatura:** Programación Orientada a Objetos
-**Carrera:** Carreras en Línea - Universidad Estatal Amazónica (UEA)
 
 ## Descripción de los programas
 
