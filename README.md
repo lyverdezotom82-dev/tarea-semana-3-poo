@@ -1,6 +1,6 @@
 # Tarea Semana 3: Programación Tradicional vs Programación Orientada a Objetos
 
-**Estudiante:** [ESCRIBE AQUÍ TU NOMBRE COMPLETO]
+**Estudiante:** Lisbeth Yulisa Verdezoto Mejia
 **Asignatura:** Programación Orientada a Objetos
 **Carrera:** Carreras en Línea - Universidad Estatal Amazónica (UEA)
 
